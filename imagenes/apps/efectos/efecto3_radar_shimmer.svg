@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#004d4d"/>
+      <stop offset="100%" stop-color="#00897b"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="300" fill="url(#bg3)"/>
+  <!-- Expanding radar pulse rings centered behind left icon (cx=175, cy=150) -->
+  <g fill="none" stroke="#64ffda" stroke-width="2.5">
+    <circle cx="175" cy="150" r="40">
+      <animate attributeName="r" from="55" to="240" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.7" to="0" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="175" cy="150" r="40">
+      <animate attributeName="r" from="55" to="240" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.7" to="0" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="175" cy="150" r="40">
+      <animate attributeName="r" from="55" to="240" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.7" to="0" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- Diagonal glass shimmer sweep across whole card -->
+  <polygon points="-220,0 -60,0 -180,300 -340,300" fill="url(#shimmer)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="1400 0" dur="4.2s" repeatCount="indefinite"/>
+  </polygon>
+</svg>

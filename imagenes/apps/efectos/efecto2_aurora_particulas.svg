@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9a2200"/>
+      <stop offset="100%" stop-color="#e65100"/>
+    </linearGradient>
+    <filter id="blurOrb" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+  <rect width="900" height="300" fill="url(#bg2)"/>
+  <!-- Moving glowing aurora orbs -->
+  <circle cx="180" cy="150" r="130" fill="#ffab40" opacity="0.55" filter="url(#blurOrb)">
+    <animate attributeName="cx" values="140;380;140" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;220;90" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="720" cy="140" r="150" fill="#ff3d00" opacity="0.5" filter="url(#blurOrb)">
+    <animate attributeName="cx" values="760;500;760" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;80;220" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="460" cy="160" r="110" fill="#ffd54f" opacity="0.35" filter="url(#blurOrb)">
+    <animate attributeName="cy" values="250;50;250" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Rising glowing particles -->
+  <g fill="#ffffff">
+    <circle cx="120" cy="280" r="3.5" opacity="0.5"><animate attributeName="cy" from="310" to="-20" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="280" r="5" opacity="0.35"><animate attributeName="cy" from="320" to="-20" dur="7s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="430" cy="280" r="3" opacity="0.45"><animate attributeName="cy" from="310" to="-20" dur="4.5s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="280" r="4.5" opacity="0.4"><animate attributeName="cy" from="320" to="-20" dur="6.2s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="790" cy="280" r="3.5" opacity="0.5"><animate attributeName="cy" from="310" to="-20" dur="5.4s" begin="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

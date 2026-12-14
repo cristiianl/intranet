@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#7c4dff" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#313688" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="innerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2258"/>
+      <stop offset="100%" stop-color="#393e8e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="300" rx="26" fill="#151842"/>
+  <!-- Rotating light beam behind inner card -->
+  <g transform="translate(450,150)">
+    <rect x="-650" y="-650" width="1300" height="1300" fill="url(#beam)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- Inner mask leaving a crisp 5px glowing animated border -->
+  <rect x="5" y="5" width="890" height="290" rx="22" fill="url(#innerBg)"/>
+</svg>
